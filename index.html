@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecting...</title>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const link = params.get("link");
+
+    if (link) {
+      window.location.href = link;
+    } else {
+      document.body.innerHTML = "<p>Link topilmadi ❌</p>";
+    }
+  </script>
+</head>
+<body>
+  <p>Yo‘naltirilmoqda...</p>
+</body>
+</html>
